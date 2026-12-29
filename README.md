@@ -1,45 +1,42 @@
-### ERROR_404/WELCOME_USER.exe ###
+![LokiFieber — IT admin, gamer and hobby dev in Frankfurt am Main](assets/frankfurt.gif)
 
-Hi 👋 My name is Lokifiber / Ivan
-=================================
+# Hey, I’m Ivan. Call me Loki 👋
 
-~ A Game Developer, Hobby Developer
------------------------------------
+I’m an IT admin in Frankfurt, Germany. I’ll boot up a game for one quick round, spot something I want to change and spend the evening in the modding tools. That still counts as gaming, right?
 
-* 🌍  I'm based in Germany Frankfurt am Main
-* ✉️  You can contact me at [loki.fieber@gmx.de](loki.fieber@gmx.de)
-* 🧠  I'm learning python
-* ⚡  Language: German, English and Russian too.
+**I vibe code with AI.** Sometimes it writes most of the code. I figure out what I want, try it out and keep tweaking until it feels right. A lot of my repos are forks or experiments built on other people’s work. Credit goes to the original creators.
 
-<a href="https://www.twitch.tv/lokifieber" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitch/status/lokifieber?logo=twitchsx&style=for-the-badge&color=0891b2&labelColor=1c1917&label=TWITCH+STATUS" /></a>
+[Email](mailto:loki.fieber@gmx.de) · [Twitch](https://www.twitch.tv/lokifieber) · [YouTube](https://www.youtube.com/c/Lokifieber041) · [LinkedIn](https://www.linkedin.com/in/ivan-iskorenko-546392231) · [Follow on GitHub](https://github.com/Lokifieber)
 
-### Skills
+## 🎮 After hours
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-<a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a>
-<a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" /></a>
-</p>
+**DeutschlandLife** · I’m the sort of person who checks which way the cockpit GPS points when you turn south in Arma Reforger.
 
+**OATH Dynamic** · A little Rust app that puts music controls at the top of my Windows desktop. My current obsession is how little RAM it can get away with.
 
-### Socials
+**OATH OS** · My personal dashboard for workouts, language practice, notes and tasks.
 
-<p align="left"> <a href="https://discord.com/users/Lokifieber#2687" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a> <a href="https://www.github.com/Lokifieber" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/ivan-iskorenko-546392231" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="https://www.youtube.com/c/Lokifieber041" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /></a> <a href="https://www.twitch.tv/lokifieber" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch.svg" width="32" height="32" /></a></p>
+## Public repos
 
-### Badges
+[<img width="49%" src="assets/0.svg" alt="VoltDeck">](https://github.com/Lokifieber/VoltDeck) [<img width="49%" src="assets/1.svg" alt="Vereinbarungsmonitor">](https://github.com/Lokifieber/Vereinbarungsmonitor_Webseite)
 
-<b>My GitHub Stats</b>
+[<img width="49%" src="assets/2.svg" alt="Hide YouTube Shorts">](https://github.com/Lokifieber/HideYouTubeShorts---Chrome-extensions) [<img width="49%" src="assets/3.svg" alt="Kingsman Discord bot">](https://github.com/Lokifieber/Kingsman_Discord_bot)
 
-<a href="http://www.github.com/Lokifieber"><img src="https://github-readme-stats.vercel.app/api?username=Lokifieber&show_icons=true&hide=&count_private=true&title_color=ef4444&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Lokifieber's GitHub stats" /></a>
+![Programming language mix](assets/stack.svg)
 
-### END - Please Contact the Administrator ###
+![Contribution city — activity over the past year](assets/city.svg)
 
-<!---
-Lokifieber/Lokifieber is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<details>
+<summary>What’s on my workbench?</summary>
+
+- **Desktop & web** · Rust, PowerShell, TypeScript, React
+- **Game modding** · Blender, Enfusion Workbench
+- **Server** · Ubuntu, Docker, game servers and local AI models
+
+</details>
+
+---
+
+**Let’s talk mods, servers or AI.** Drop me a line in German, English or Russian at [loki.fieber@gmx.de](mailto:loki.fieber@gmx.de).
+
+`ERROR_404 · Free evening not found. The admin is fixing one last thing.`

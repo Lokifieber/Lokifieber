@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="176" viewBox="0 0 480 176">
+    <defs><radialGradient id="bg" cx="85%" cy="0%" r="104%">
+    <stop stop-color="#094c35"/><stop offset=".58" stop-color="#06261a"/><stop offset="1" stop-color="#03150e"/></radialGradient></defs>
+    <rect x="1" y="1" width="478" height="174" rx="19" fill="url(#bg)" stroke="#187a4b" stroke-width="2"/><text x="23" y="33" fill="#58ff95" font-family="monospace" font-weight="bold" font-size="16">04  /  DISCORD BOT</text><text x="23" y="86" fill="#edfff1" font-family="Arial, sans-serif" font-weight="bold" font-size="31">Kingsman</text><circle cx="30" cy="134" r="6" fill="#ffd570"/><text x="48" y="141" fill="#a3cebb" font-family="Arial, sans-serif" font-weight="bold" font-size="20">Python</text><g fill="none" stroke-width="9"><circle cx="407" cy="88" r="46" stroke="#1c4936"/>
+        <circle cx="407" cy="88" r="46" stroke="#ffd570" stroke-dasharray="289.026 290" transform="rotate(-90 407 88)"/></g><text x="380.2" y="96" fill="#edfff1" font-family="monospace" font-weight="bold" font-size="22">100%</text></svg>
