@@ -20,7 +20,7 @@ I’m an IT admin in Frankfurt, Germany. I’ll boot up a game for one quick rou
 
 [<img width="49%" src="assets/0.svg" alt="VoltDeck">](https://github.com/Lokifieber/VoltDeck) [<img width="49%" src="assets/1.svg" alt="Vereinbarungsmonitor">](https://github.com/Lokifieber/Vereinbarungsmonitor_Webseite)
 
-[<img width="49%" src="assets/2.svg" alt="Hide YouTube Shorts">](https://github.com/Lokifieber/HideYouTubeShorts---Chrome-extensions) [<img width="49%" src="assets/3.svg" alt="Kingsman Discord bot">](https://github.com/Lokifieber/Kingsman_Discord_bot)
+[<img width="49%" src="assets/2.svg" alt="VIEWNORY">](https://github.com/Lokifieber/VIEWNORY) [<img width="49%" src="assets/3.svg" alt="Kingsman Discord bot">](https://github.com/Lokifieber/Kingsman_Discord_bot)
 
 ![Programming language mix](assets/stack.svg)
 
